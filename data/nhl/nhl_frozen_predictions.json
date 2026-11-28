@@ -1142,5 +1142,137 @@
   "home_win_prob": 62.0,
   "predicted_winner": "Edmonton Oilers",
   "puck_drop": "2026-11-28T01:00Z"
+ },
+ "401892811": {
+  "away_goalie": "Andrei Vasilevskiy",
+  "away_team": "Tampa Bay Lightning",
+  "away_win_prob": 53.8,
+  "frozen_at": "2026-11-28T22:33:54Z",
+  "home_goalie": "Akira Schmid",
+  "home_team": "Florida Panthers",
+  "home_win_prob": 46.2,
+  "predicted_winner": "Tampa Bay Lightning",
+  "puck_drop": "2026-11-28T23:00Z"
+ },
+ "401892812": {
+  "away_goalie": "Justus Annunen",
+  "away_team": "Nashville Predators",
+  "away_win_prob": 42.8,
+  "frozen_at": "2026-11-28T22:33:54Z",
+  "home_goalie": "Daniil Tarasov",
+  "home_team": "Detroit Red Wings",
+  "home_win_prob": 57.2,
+  "predicted_winner": "Detroit Red Wings",
+  "puck_drop": "2026-11-29T00:00Z"
+ },
+ "401892813": {
+  "away_goalie": "Nico Daws",
+  "away_team": "Winnipeg Jets",
+  "away_win_prob": 34.8,
+  "frozen_at": "2026-11-28T22:33:54Z",
+  "home_goalie": "Connor Hellebuyck",
+  "home_team": "New Jersey Devils",
+  "home_win_prob": 65.2,
+  "predicted_winner": "New Jersey Devils",
+  "puck_drop": "2026-11-29T00:00Z"
+ },
+ "401892814": {
+  "away_goalie": "Dustin Wolf",
+  "away_team": "Calgary Flames",
+  "away_win_prob": 39.8,
+  "frozen_at": "2026-11-28T22:33:54Z",
+  "home_goalie": "Joonas Korpisalo",
+  "home_team": "New York Rangers",
+  "home_win_prob": 60.2,
+  "predicted_winner": "New York Rangers",
+  "puck_drop": "2026-11-29T00:00Z"
+ },
+ "401892815": {
+  "away_goalie": "Sergei Bobrovsky",
+  "away_team": "Toronto Maple Leafs",
+  "away_win_prob": 44.2,
+  "frozen_at": "2026-11-28T22:33:54Z",
+  "home_goalie": "Arturs Silovs",
+  "home_team": "Pittsburgh Penguins",
+  "home_win_prob": 55.8,
+  "predicted_winner": "Pittsburgh Penguins",
+  "puck_drop": "2026-11-29T00:00Z"
+ },
+ "401892816": {
+  "away_goalie": "Samuel Ersson",
+  "away_team": "Ottawa Senators",
+  "away_win_prob": 21.0,
+  "frozen_at": "2026-11-28T22:33:54Z",
+  "home_goalie": "Pyotr Kochetkov",
+  "home_team": "Carolina Hurricanes",
+  "home_win_prob": 79.0,
+  "predicted_winner": "Carolina Hurricanes",
+  "puck_drop": "2026-11-29T00:00Z"
+ },
+ "401892817": {
+  "away_goalie": "Clay Stevenson",
+  "away_team": "Washington Capitals",
+  "away_win_prob": 59.3,
+  "frozen_at": "2026-11-28T22:33:54Z",
+  "home_goalie": "Jordan Binnington",
+  "home_team": "St. Louis Blues",
+  "home_win_prob": 40.7,
+  "predicted_winner": "Washington Capitals",
+  "puck_drop": "2026-11-29T00:00Z"
+ },
+ "401892818": {
+  "away_goalie": "Ilya Sorokin",
+  "away_team": "New York Islanders",
+  "away_win_prob": 46.3,
+  "frozen_at": "2026-11-28T22:33:54Z",
+  "home_goalie": "Joseph Woll",
+  "home_team": "Philadelphia Flyers",
+  "home_win_prob": 53.7,
+  "predicted_winner": "Philadelphia Flyers",
+  "puck_drop": "2026-11-29T00:30Z"
+ },
+ "401892819": {
+  "away_goalie": "Sebastian Cossa",
+  "away_team": "Utah Mammoth",
+  "away_win_prob": 48.2,
+  "frozen_at": "2026-11-28T22:33:54Z",
+  "home_goalie": "Jake Oettinger",
+  "home_team": "Dallas Stars",
+  "home_win_prob": 51.8,
+  "predicted_winner": "Dallas Stars",
+  "puck_drop": "2026-11-29T01:00Z"
+ },
+ "401892820": {
+  "away_goalie": "Alex Nedeljkovic",
+  "away_team": "San Jose Sharks",
+  "away_win_prob": 25.5,
+  "frozen_at": "2026-11-28T22:33:54Z",
+  "home_goalie": "Scott Wedgewood",
+  "home_team": "Colorado Avalanche",
+  "home_win_prob": 74.5,
+  "predicted_winner": "Colorado Avalanche",
+  "puck_drop": "2026-11-29T02:00Z"
+ },
+ "401892821": {
+  "away_goalie": "Lukas Dostal",
+  "away_team": "Anaheim Ducks",
+  "away_win_prob": 51.8,
+  "frozen_at": "2026-11-28T22:33:54Z",
+  "home_goalie": "Anton Forsberg",
+  "home_team": "Los Angeles Kings",
+  "home_win_prob": 48.2,
+  "predicted_winner": "Anaheim Ducks",
+  "puck_drop": "2026-11-29T02:00Z"
+ },
+ "401892822": {
+  "away_goalie": "Devon Levi",
+  "away_team": "Edmonton Oilers",
+  "away_win_prob": 53.2,
+  "frozen_at": "2026-11-28T22:33:54Z",
+  "home_goalie": "Joey Daccord",
+  "home_team": "Seattle Kraken",
+  "home_win_prob": 46.8,
+  "predicted_winner": "Edmonton Oilers",
+  "puck_drop": "2026-11-29T03:00Z"
  }
 }
