@@ -2051,5 +2051,75 @@
   "predicted_winner": "Minnesota Timberwolves",
   "projected_total": 225,
   "tipoff": "2026-11-30T02:00Z"
+ },
+ "401910061": {
+  "away_team": "Washington Wizards",
+  "away_win_prob": 40.5,
+  "frozen_at": "2026-11-30T10:26:12Z",
+  "home_team": "Charlotte Hornets",
+  "home_win_prob": 59.5,
+  "predicted_winner": "Charlotte Hornets",
+  "projected_total": 222,
+  "tipoff": "2026-12-01T00:00Z"
+ },
+ "401910062": {
+  "away_team": "Denver Nuggets",
+  "away_win_prob": 53.8,
+  "frozen_at": "2026-11-30T10:26:12Z",
+  "home_team": "Detroit Pistons",
+  "home_win_prob": 46.2,
+  "predicted_winner": "Denver Nuggets",
+  "projected_total": 226,
+  "tipoff": "2026-12-01T00:00Z"
+ },
+ "401910063": {
+  "away_team": "Oklahoma City Thunder",
+  "away_win_prob": 67.8,
+  "frozen_at": "2026-11-30T10:26:12Z",
+  "home_team": "Brooklyn Nets",
+  "home_win_prob": 32.2,
+  "predicted_winner": "Oklahoma City Thunder",
+  "projected_total": 228,
+  "tipoff": "2026-12-01T00:30Z"
+ },
+ "401910064": {
+  "away_team": "Los Angeles Lakers",
+  "away_win_prob": 32.9,
+  "frozen_at": "2026-11-30T10:26:12Z",
+  "home_team": "Houston Rockets",
+  "home_win_prob": 67.1,
+  "predicted_winner": "Houston Rockets",
+  "projected_total": 226,
+  "tipoff": "2026-12-01T00:30Z"
+ },
+ "401910065": {
+  "away_team": "Boston Celtics",
+  "away_win_prob": 54.7,
+  "frozen_at": "2026-11-30T10:26:12Z",
+  "home_team": "Dallas Mavericks",
+  "home_win_prob": 45.3,
+  "predicted_winner": "Boston Celtics",
+  "projected_total": 218,
+  "tipoff": "2026-12-01T01:00Z"
+ },
+ "401910066": {
+  "away_team": "San Antonio Spurs",
+  "away_win_prob": 82.9,
+  "frozen_at": "2026-11-30T10:26:12Z",
+  "home_team": "Milwaukee Bucks",
+  "home_win_prob": 17.1,
+  "predicted_winner": "San Antonio Spurs",
+  "projected_total": 224,
+  "tipoff": "2026-12-01T01:00Z"
+ },
+ "401910067": {
+  "away_team": "New Orleans Pelicans",
+  "away_win_prob": 53.5,
+  "frozen_at": "2026-11-30T10:26:12Z",
+  "home_team": "Sacramento Kings",
+  "home_win_prob": 46.5,
+  "predicted_winner": "New Orleans Pelicans",
+  "projected_total": 230,
+  "tipoff": "2026-12-01T03:00Z"
  }
 }
