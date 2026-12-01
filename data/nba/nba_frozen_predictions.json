@@ -2154,20 +2154,20 @@
  },
  "401910071": {
   "away_team": "New York Knicks",
-  "away_win_prob": 72.3,
-  "frozen_at": "2026-12-01T10:52:49Z",
+  "away_win_prob": 71.1,
+  "frozen_at": "2026-12-01T17:58:27Z",
   "home_team": "Chicago Bulls",
-  "home_win_prob": 27.7,
+  "home_win_prob": 28.9,
   "predicted_winner": "New York Knicks",
   "projected_total": 226,
   "tipoff": "2026-12-02T01:00Z"
  },
  "401910072": {
   "away_team": "Toronto Raptors",
-  "away_win_prob": 28.1,
-  "frozen_at": "2026-12-01T10:52:49Z",
+  "away_win_prob": 28.8,
+  "frozen_at": "2026-12-01T17:58:28Z",
   "home_team": "Houston Rockets",
-  "home_win_prob": 71.9,
+  "home_win_prob": 71.2,
   "predicted_winner": "Houston Rockets",
   "projected_total": 225,
   "tipoff": "2026-12-02T01:30Z"
