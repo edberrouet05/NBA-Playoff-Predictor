@@ -1373,5 +1373,38 @@
   "home_win_prob": 43.5,
   "predicted_winner": "Vegas Golden Knights",
   "puck_drop": "2026-12-02T03:00Z"
+ },
+ "401892840": {
+  "away_goalie": "Andrei Vasilevskiy",
+  "away_team": "Tampa Bay Lightning",
+  "away_win_prob": 58.0,
+  "frozen_at": "2026-12-02T14:02:03Z",
+  "home_goalie": "Jakub Dobes",
+  "home_team": "Montreal Canadiens",
+  "home_win_prob": 42.0,
+  "predicted_winner": "Tampa Bay Lightning",
+  "puck_drop": "2026-12-03T00:30Z"
+ },
+ "401892841": {
+  "away_goalie": "Arturs Silovs",
+  "away_team": "Pittsburgh Penguins",
+  "away_win_prob": 44.8,
+  "frozen_at": "2026-12-02T14:02:03Z",
+  "home_goalie": "Joel Hofer",
+  "home_team": "St. Louis Blues",
+  "home_win_prob": 55.2,
+  "predicted_winner": "St. Louis Blues",
+  "puck_drop": "2026-12-03T01:00Z"
+ },
+ "401892842": {
+  "away_goalie": "Stuart Skinner",
+  "away_team": "Winnipeg Jets",
+  "away_win_prob": 40.2,
+  "frozen_at": "2026-12-02T14:02:03Z",
+  "home_goalie": "Karel Vejmelka",
+  "home_team": "Utah Mammoth",
+  "home_win_prob": 59.8,
+  "predicted_winner": "Utah Mammoth",
+  "puck_drop": "2026-12-03T02:30Z"
  }
 }
