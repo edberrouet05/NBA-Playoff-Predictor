@@ -2201,5 +2201,115 @@
   "predicted_winner": "Golden State Warriors",
   "projected_total": 223,
   "tipoff": "2026-12-02T03:00Z"
+ },
+ "401910076": {
+  "away_team": "Memphis Grizzlies",
+  "away_win_prob": 29.6,
+  "frozen_at": "2026-12-02T17:28:52Z",
+  "home_team": "Detroit Pistons",
+  "home_win_prob": 70.4,
+  "predicted_winner": "Detroit Pistons",
+  "projected_total": 221,
+  "tipoff": "2026-12-03T00:00Z"
+ },
+ "401910077": {
+  "away_team": "Denver Nuggets",
+  "away_win_prob": 52.0,
+  "frozen_at": "2026-12-02T17:28:52Z",
+  "home_team": "Philadelphia 76ers",
+  "home_win_prob": 48.0,
+  "predicted_winner": "Denver Nuggets",
+  "projected_total": 228,
+  "tipoff": "2026-12-03T00:00Z"
+ },
+ "401910078": {
+  "away_team": "Charlotte Hornets",
+  "away_win_prob": 16.8,
+  "frozen_at": "2026-12-02T17:28:52Z",
+  "home_team": "Boston Celtics",
+  "home_win_prob": 83.2,
+  "predicted_winner": "Boston Celtics",
+  "projected_total": 215,
+  "tipoff": "2026-12-03T00:30Z"
+ },
+ "401910079": {
+  "away_team": "Orlando Magic",
+  "away_win_prob": 49.3,
+  "frozen_at": "2026-12-02T17:28:52Z",
+  "home_team": "Dallas Mavericks",
+  "home_win_prob": 50.7,
+  "predicted_winner": "Dallas Mavericks",
+  "projected_total": 222,
+  "tipoff": "2026-12-03T01:00Z"
+ },
+ "401910080": {
+  "away_team": "New York Knicks",
+  "away_win_prob": 70.9,
+  "frozen_at": "2026-12-02T17:28:52Z",
+  "home_team": "Milwaukee Bucks",
+  "home_win_prob": 29.1,
+  "predicted_winner": "New York Knicks",
+  "projected_total": 223,
+  "tipoff": "2026-12-03T01:00Z"
+ },
+ "401910081": {
+  "away_team": "Los Angeles Lakers",
+  "away_win_prob": 74.6,
+  "frozen_at": "2026-12-02T17:28:52Z",
+  "home_team": "New Orleans Pelicans",
+  "home_win_prob": 25.4,
+  "predicted_winner": "Los Angeles Lakers",
+  "projected_total": 227,
+  "tipoff": "2026-12-03T01:00Z"
+ },
+ "401910082": {
+  "away_team": "Brooklyn Nets",
+  "away_win_prob": 17.7,
+  "frozen_at": "2026-12-02T17:28:52Z",
+  "home_team": "Oklahoma City Thunder",
+  "home_win_prob": 82.3,
+  "predicted_winner": "Oklahoma City Thunder",
+  "projected_total": 227,
+  "tipoff": "2026-12-03T01:00Z"
+ },
+ "401910083": {
+  "away_team": "Sacramento Kings",
+  "away_win_prob": 22.8,
+  "frozen_at": "2026-12-02T17:28:52Z",
+  "home_team": "Phoenix Suns",
+  "home_win_prob": 77.2,
+  "predicted_winner": "Phoenix Suns",
+  "projected_total": 225,
+  "tipoff": "2026-12-03T02:00Z"
+ },
+ "401910084": {
+  "away_team": "Minnesota Timberwolves",
+  "away_win_prob": 62.7,
+  "frozen_at": "2026-12-02T17:28:52Z",
+  "home_team": "LA Clippers",
+  "home_win_prob": 37.3,
+  "predicted_winner": "Minnesota Timberwolves",
+  "projected_total": 222,
+  "tipoff": "2026-12-03T03:30Z"
+ },
+ "401910085": {
+  "away_team": "Indiana Pacers",
+  "away_win_prob": 19.1,
+  "frozen_at": "2026-12-02T17:28:52Z",
+  "home_team": "Atlanta Hawks",
+  "home_win_prob": 80.9,
+  "predicted_winner": "Atlanta Hawks",
+  "projected_total": 225,
+  "tipoff": "2026-12-03T01:00Z"
+ },
+ "401910088": {
+  "away_team": "Toronto Raptors",
+  "away_win_prob": 16.3,
+  "frozen_at": "2026-12-02T17:28:52Z",
+  "home_team": "San Antonio Spurs",
+  "home_win_prob": 83.7,
+  "predicted_winner": "San Antonio Spurs",
+  "projected_total": 224,
+  "tipoff": "2026-12-03T01:00Z"
  }
 }
