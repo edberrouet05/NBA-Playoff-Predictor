@@ -1377,11 +1377,11 @@
  "401892840": {
   "away_goalie": "Andrei Vasilevskiy",
   "away_team": "Tampa Bay Lightning",
-  "away_win_prob": 58.0,
-  "frozen_at": "2026-12-02T14:02:03Z",
-  "home_goalie": "Jakub Dobes",
+  "away_win_prob": 54.9,
+  "frozen_at": "2026-12-02T17:26:20Z",
+  "home_goalie": "Jacob Fowler",
   "home_team": "Montreal Canadiens",
-  "home_win_prob": 42.0,
+  "home_win_prob": 45.1,
   "predicted_winner": "Tampa Bay Lightning",
   "puck_drop": "2026-12-03T00:30Z"
  },
