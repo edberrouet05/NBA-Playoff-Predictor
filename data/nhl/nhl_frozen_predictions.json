@@ -1507,24 +1507,24 @@
   "puck_drop": "2026-12-04T01:00Z"
  },
  "401892852": {
-  "away_goalie": "Jake Oettinger",
+  "away_goalie": "Casey DeSmith",
   "away_team": "Dallas Stars",
-  "away_win_prob": 62.0,
-  "frozen_at": "2026-12-03T18:23:58Z",
-  "home_goalie": "Joey Daccord",
+  "away_win_prob": 60.8,
+  "frozen_at": "2026-12-03T21:32:35Z",
+  "home_goalie": "Nikke Kokko",
   "home_team": "Seattle Kraken",
-  "home_win_prob": 38.0,
+  "home_win_prob": 39.2,
   "predicted_winner": "Dallas Stars",
   "puck_drop": "2026-12-04T03:00Z"
  },
  "401892853": {
   "away_goalie": "Sebastian Cossa",
   "away_team": "Utah Mammoth",
-  "away_win_prob": 39.5,
-  "frozen_at": "2026-12-03T18:23:58Z",
-  "home_goalie": "Carter Hart",
+  "away_win_prob": 39.8,
+  "frozen_at": "2026-12-03T21:32:35Z",
+  "home_goalie": "Adin Hill",
   "home_team": "Vegas Golden Knights",
-  "home_win_prob": 60.5,
+  "home_win_prob": 60.2,
   "predicted_winner": "Vegas Golden Knights",
   "puck_drop": "2026-12-04T03:00Z"
  },
