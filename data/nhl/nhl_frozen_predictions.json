@@ -1538,5 +1538,49 @@
   "home_win_prob": 40.4,
   "predicted_winner": "Minnesota Wild",
   "puck_drop": "2026-12-04T03:00Z"
+ },
+ "401892855": {
+  "away_goalie": "Yaroslav Askarov",
+  "away_team": "San Jose Sharks",
+  "away_win_prob": 37.3,
+  "frozen_at": "2026-12-04T11:02:36Z",
+  "home_goalie": "Semyon Varlamov",
+  "home_team": "New York Islanders",
+  "home_win_prob": 62.7,
+  "predicted_winner": "New York Islanders",
+  "puck_drop": "2026-12-05T00:00Z"
+ },
+ "401892856": {
+  "away_goalie": "Drew Commesso",
+  "away_team": "Chicago Blackhawks",
+  "away_win_prob": 29.2,
+  "frozen_at": "2026-12-04T11:02:36Z",
+  "home_goalie": "Joel Hofer",
+  "home_team": "St. Louis Blues",
+  "home_win_prob": 70.8,
+  "predicted_winner": "St. Louis Blues",
+  "puck_drop": "2026-12-05T01:00Z"
+ },
+ "401892857": {
+  "away_goalie": "Alex Lyon",
+  "away_team": "Buffalo Sabres",
+  "away_win_prob": 61.6,
+  "frozen_at": "2026-12-04T11:02:36Z",
+  "home_goalie": "Leevi Merilainen",
+  "home_team": "Vancouver Canucks",
+  "home_win_prob": 38.4,
+  "predicted_winner": "Buffalo Sabres",
+  "puck_drop": "2026-12-05T02:00Z"
+ },
+ "401892858": {
+  "away_goalie": "Joey Daccord",
+  "away_team": "Seattle Kraken",
+  "away_win_prob": 30.8,
+  "frozen_at": "2026-12-04T11:02:36Z",
+  "home_goalie": "Lukas Dostal",
+  "home_team": "Anaheim Ducks",
+  "home_win_prob": 69.2,
+  "predicted_winner": "Anaheim Ducks",
+  "puck_drop": "2026-12-05T03:00Z"
  }
 }
