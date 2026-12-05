@@ -1582,5 +1582,82 @@
   "home_win_prob": 69.4,
   "predicted_winner": "Anaheim Ducks",
   "puck_drop": "2026-12-05T03:00Z"
+ },
+ "401892864": {
+  "away_goalie": "Andrei Vasilevskiy",
+  "away_team": "Tampa Bay Lightning",
+  "away_win_prob": 51.8,
+  "frozen_at": "2026-12-05T22:46:24Z",
+  "home_goalie": "Linus Ullmark",
+  "home_team": "Ottawa Senators",
+  "home_win_prob": 48.2,
+  "predicted_winner": "Tampa Bay Lightning",
+  "puck_drop": "2026-12-06T00:00Z"
+ },
+ "401892865": {
+  "away_goalie": "Scott Wedgewood",
+  "away_team": "Colorado Avalanche",
+  "away_win_prob": 62.3,
+  "frozen_at": "2026-12-05T22:46:24Z",
+  "home_goalie": "Joonas Korpisalo",
+  "home_team": "New York Rangers",
+  "home_win_prob": 37.7,
+  "predicted_winner": "Colorado Avalanche",
+  "puck_drop": "2026-12-06T00:00Z"
+ },
+ "401892866": {
+  "away_goalie": "Anthony Stolarz",
+  "away_team": "Toronto Maple Leafs",
+  "away_win_prob": 23.3,
+  "frozen_at": "2026-12-05T22:46:24Z",
+  "home_goalie": "Brandon Bussi",
+  "home_team": "Carolina Hurricanes",
+  "home_win_prob": 76.7,
+  "predicted_winner": "Carolina Hurricanes",
+  "puck_drop": "2026-12-06T00:00Z"
+ },
+ "401892867": {
+  "away_goalie": "Stuart Skinner",
+  "away_team": "Winnipeg Jets",
+  "away_win_prob": 37.8,
+  "frozen_at": "2026-12-05T22:46:24Z",
+  "home_goalie": "Carter Hart",
+  "home_team": "Vegas Golden Knights",
+  "home_win_prob": 62.2,
+  "predicted_winner": "Vegas Golden Knights",
+  "puck_drop": "2026-12-06T00:00Z"
+ },
+ "401892868": {
+  "away_goalie": "Joseph Woll",
+  "away_team": "Philadelphia Flyers",
+  "away_win_prob": 34.5,
+  "frozen_at": "2026-12-05T22:46:24Z",
+  "home_goalie": "Filip Gustavsson",
+  "home_team": "Minnesota Wild",
+  "home_win_prob": 65.5,
+  "predicted_winner": "Minnesota Wild",
+  "puck_drop": "2026-12-06T01:00Z"
+ },
+ "401892869": {
+  "away_goalie": "Karel Vejmelka",
+  "away_team": "Utah Mammoth",
+  "away_win_prob": 52.7,
+  "frozen_at": "2026-12-05T22:46:24Z",
+  "home_goalie": "Anton Forsberg",
+  "home_team": "Los Angeles Kings",
+  "home_win_prob": 47.3,
+  "predicted_winner": "Utah Mammoth",
+  "puck_drop": "2026-12-06T03:00Z"
+ },
+ "401892870": {
+  "away_goalie": "Jake Oettinger",
+  "away_team": "Dallas Stars",
+  "away_win_prob": 78.0,
+  "frozen_at": "2026-12-05T22:46:24Z",
+  "home_goalie": "Kevin Lankinen",
+  "home_team": "Vancouver Canucks",
+  "home_win_prob": 22.0,
+  "predicted_winner": "Dallas Stars",
+  "puck_drop": "2026-12-06T03:00Z"
  }
 }
