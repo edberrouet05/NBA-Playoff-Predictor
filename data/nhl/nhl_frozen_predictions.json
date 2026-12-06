@@ -1659,5 +1659,49 @@
   "home_win_prob": 22.0,
   "predicted_winner": "Dallas Stars",
   "puck_drop": "2026-12-06T03:00Z"
+ },
+ "401892873": {
+  "away_goalie": "Samuel Ersson",
+  "away_team": "Ottawa Senators",
+  "away_win_prob": 44.2,
+  "frozen_at": "2026-12-06T22:47:16Z",
+  "home_goalie": "Jakub Dobes",
+  "home_team": "Montreal Canadiens",
+  "home_win_prob": 55.8,
+  "predicted_winner": "Montreal Canadiens",
+  "puck_drop": "2026-12-07T00:00Z"
+ },
+ "401892874": {
+  "away_goalie": "Devon Levi",
+  "away_team": "Edmonton Oilers",
+  "away_win_prob": 65.0,
+  "frozen_at": "2026-12-06T22:47:16Z",
+  "home_goalie": "Spencer Knight",
+  "home_team": "Chicago Blackhawks",
+  "home_win_prob": 35.0,
+  "predicted_winner": "Edmonton Oilers",
+  "puck_drop": "2026-12-07T00:00Z"
+ },
+ "401892875": {
+  "away_goalie": "Stuart Skinner",
+  "away_team": "Winnipeg Jets",
+  "away_win_prob": 33.4,
+  "frozen_at": "2026-12-06T22:47:16Z",
+  "home_goalie": "Lukas Dostal",
+  "home_team": "Anaheim Ducks",
+  "home_win_prob": 66.6,
+  "predicted_winner": "Anaheim Ducks",
+  "puck_drop": "2026-12-07T01:00Z"
+ },
+ "401892876": {
+  "away_goalie": "Ukko-Pekka Luukkonen",
+  "away_team": "Buffalo Sabres",
+  "away_win_prob": 54.8,
+  "frozen_at": "2026-12-06T22:47:17Z",
+  "home_goalie": "Nikke Kokko",
+  "home_team": "Seattle Kraken",
+  "home_win_prob": 45.2,
+  "predicted_winner": "Buffalo Sabres",
+  "puck_drop": "2026-12-07T01:00Z"
  }
 }
