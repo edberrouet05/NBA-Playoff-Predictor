@@ -2362,6 +2362,26 @@
   "projected_total": 224,
   "tipoff": "2026-12-04T03:00Z"
  },
+ "401937079": {
+  "away_team": "Boston Celtics",
+  "away_win_prob": 54.9,
+  "frozen_at": "2026-12-08T12:15:41Z",
+  "home_team": "Atlanta Hawks",
+  "home_win_prob": 45.1,
+  "predicted_winner": "Boston Celtics",
+  "projected_total": 218,
+  "tipoff": "2026-12-09T00:00Z"
+ },
+ "401937080": {
+  "away_team": "San Antonio Spurs",
+  "away_win_prob": 74.7,
+  "frozen_at": "2026-12-08T12:15:41Z",
+  "home_team": "Memphis Grizzlies",
+  "home_win_prob": 25.3,
+  "predicted_winner": "San Antonio Spurs",
+  "projected_total": 223,
+  "tipoff": "2026-12-09T02:30Z"
+ },
  "401937098": {
   "away_team": "Orlando Magic",
   "away_win_prob": 46.4,
