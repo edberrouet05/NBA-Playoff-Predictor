@@ -1801,5 +1801,155 @@
   "kickoff": "2026-12-08T01:15Z",
   "predicted_winner": "Seattle Seahawks",
   "projected_total": 48
+ },
+ "401873109": {
+  "away_team": "Minnesota Vikings",
+  "away_win_prob": 59.3,
+  "frozen_at": "2026-12-09T06:43:22Z",
+  "home_team": "New England Patriots",
+  "home_win_prob": 40.7,
+  "kickoff": "2026-12-11T01:15Z",
+  "predicted_winner": "Minnesota Vikings",
+  "projected_total": 42
+ },
+ "401873110": {
+  "away_team": "Atlanta Falcons",
+  "away_win_prob": 40.6,
+  "frozen_at": "2026-12-09T06:43:22Z",
+  "home_team": "Cleveland Browns",
+  "home_win_prob": 59.4,
+  "kickoff": "2026-12-13T18:00Z",
+  "predicted_winner": "Cleveland Browns",
+  "projected_total": 40
+ },
+ "401873111": {
+  "away_team": "Chicago Bears",
+  "away_win_prob": 84.2,
+  "frozen_at": "2026-12-09T06:43:22Z",
+  "home_team": "Miami Dolphins",
+  "home_win_prob": 15.8,
+  "kickoff": "2026-12-13T18:00Z",
+  "predicted_winner": "Chicago Bears",
+  "projected_total": 42
+ },
+ "401873112": {
+  "away_team": "Denver Broncos",
+  "away_win_prob": 65.3,
+  "frozen_at": "2026-12-09T06:43:22Z",
+  "home_team": "New York Jets",
+  "home_win_prob": 34.7,
+  "kickoff": "2026-12-13T18:00Z",
+  "predicted_winner": "Denver Broncos",
+  "projected_total": 45
+ },
+ "401873113": {
+  "away_team": "Houston Texans",
+  "away_win_prob": 53.8,
+  "frozen_at": "2026-12-09T06:43:22Z",
+  "home_team": "Washington Commanders",
+  "home_win_prob": 46.2,
+  "kickoff": "2026-12-13T18:00Z",
+  "predicted_winner": "Houston Texans",
+  "projected_total": 46
+ },
+ "401873114": {
+  "away_team": "Indianapolis Colts",
+  "away_win_prob": 45.0,
+  "frozen_at": "2026-12-09T06:43:22Z",
+  "home_team": "Philadelphia Eagles",
+  "home_win_prob": 55.0,
+  "kickoff": "2026-12-13T18:00Z",
+  "predicted_winner": "Philadelphia Eagles",
+  "projected_total": 41
+ },
+ "401873115": {
+  "away_team": "New Orleans Saints",
+  "away_win_prob": 30.2,
+  "frozen_at": "2026-12-09T06:43:22Z",
+  "home_team": "Carolina Panthers",
+  "home_win_prob": 69.8,
+  "kickoff": "2026-12-13T18:00Z",
+  "predicted_winner": "Carolina Panthers",
+  "projected_total": 42
+ },
+ "401873116": {
+  "away_team": "Tampa Bay Buccaneers",
+  "away_win_prob": 46.6,
+  "frozen_at": "2026-12-09T06:43:22Z",
+  "home_team": "Baltimore Ravens",
+  "home_win_prob": 53.4,
+  "kickoff": "2026-12-13T18:00Z",
+  "predicted_winner": "Baltimore Ravens",
+  "projected_total": 44
+ },
+ "401873117": {
+  "away_team": "Tennessee Titans",
+  "away_win_prob": 13.4,
+  "frozen_at": "2026-12-09T06:43:22Z",
+  "home_team": "Detroit Lions",
+  "home_win_prob": 86.6,
+  "kickoff": "2026-12-13T18:00Z",
+  "predicted_winner": "Detroit Lions",
+  "projected_total": 51
+ },
+ "401873118": {
+  "away_team": "Los Angeles Chargers",
+  "away_win_prob": 40.3,
+  "frozen_at": "2026-12-09T06:43:22Z",
+  "home_team": "Las Vegas Raiders",
+  "home_win_prob": 59.7,
+  "kickoff": "2026-12-13T21:05Z",
+  "predicted_winner": "Las Vegas Raiders",
+  "projected_total": 46
+ },
+ "401873119": {
+  "away_team": "Kansas City Chiefs",
+  "away_win_prob": 51.9,
+  "frozen_at": "2026-12-09T06:43:22Z",
+  "home_team": "Cincinnati Bengals",
+  "home_win_prob": 48.1,
+  "kickoff": "2026-12-13T18:00Z",
+  "predicted_winner": "Kansas City Chiefs",
+  "projected_total": 49
+ },
+ "401873120": {
+  "away_team": "Los Angeles Rams",
+  "away_win_prob": 31.5,
+  "frozen_at": "2026-12-09T06:43:22Z",
+  "home_team": "San Francisco 49ers",
+  "home_win_prob": 68.5,
+  "kickoff": "2026-12-13T21:25Z",
+  "predicted_winner": "San Francisco 49ers",
+  "projected_total": 50
+ },
+ "401873121": {
+  "away_team": "New York Giants",
+  "away_win_prob": 28.4,
+  "frozen_at": "2026-12-09T06:43:22Z",
+  "home_team": "Seattle Seahawks",
+  "home_win_prob": 71.6,
+  "kickoff": "2026-12-13T21:25Z",
+  "predicted_winner": "Seattle Seahawks",
+  "projected_total": 43
+ },
+ "401873122": {
+  "away_team": "Buffalo Bills",
+  "away_win_prob": 59.9,
+  "frozen_at": "2026-12-09T06:43:22Z",
+  "home_team": "Green Bay Packers",
+  "home_win_prob": 40.1,
+  "kickoff": "2026-12-14T01:20Z",
+  "predicted_winner": "Buffalo Bills",
+  "projected_total": 49
+ },
+ "401873123": {
+  "away_team": "Pittsburgh Steelers",
+  "away_win_prob": 38.3,
+  "frozen_at": "2026-12-09T06:43:22Z",
+  "home_team": "Jacksonville Jaguars",
+  "home_win_prob": 61.7,
+  "kickoff": "2026-12-15T01:15Z",
+  "predicted_winner": "Jacksonville Jaguars",
+  "projected_total": 44
  }
 }
