@@ -1813,5 +1813,38 @@
   "home_win_prob": 49.7,
   "predicted_winner": "Seattle Kraken",
   "puck_drop": "2026-12-09T03:00Z"
+ },
+ "401892891": {
+  "away_goalie": "Daniil Tarasov",
+  "away_team": "Detroit Red Wings",
+  "away_win_prob": 34.4,
+  "frozen_at": "2026-12-09T12:49:18Z",
+  "home_goalie": "Connor Hellebuyck",
+  "home_team": "New Jersey Devils",
+  "home_win_prob": 65.6,
+  "predicted_winner": "New Jersey Devils",
+  "puck_drop": "2026-12-10T00:00Z"
+ },
+ "401892892": {
+  "away_goalie": "Anthony Stolarz",
+  "away_team": "Toronto Maple Leafs",
+  "away_win_prob": 31.6,
+  "frozen_at": "2026-12-09T12:49:18Z",
+  "home_goalie": "Jake Oettinger",
+  "home_team": "Dallas Stars",
+  "home_win_prob": 68.4,
+  "predicted_winner": "Dallas Stars",
+  "puck_drop": "2026-12-10T00:30Z"
+ },
+ "401892893": {
+  "away_goalie": "Alex Nedeljkovic",
+  "away_team": "San Jose Sharks",
+  "away_win_prob": 32.2,
+  "frozen_at": "2026-12-09T12:49:18Z",
+  "home_goalie": "Darcy Kuemper",
+  "home_team": "Los Angeles Kings",
+  "home_win_prob": 67.8,
+  "predicted_winner": "Los Angeles Kings",
+  "puck_drop": "2026-12-10T02:30Z"
  }
 }
