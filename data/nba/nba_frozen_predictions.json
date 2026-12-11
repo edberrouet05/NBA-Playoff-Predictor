@@ -514,6 +514,16 @@
   "projected_total": 224,
   "tipoff": "2026-12-05T02:30Z"
  },
+ "401909456": {
+  "away_team": "San Antonio Spurs",
+  "away_win_prob": 54.9,
+  "frozen_at": "2026-12-11T11:36:40Z",
+  "home_team": "Boston Celtics",
+  "home_win_prob": 45.1,
+  "predicted_winner": "San Antonio Spurs",
+  "projected_total": 218,
+  "tipoff": "2026-12-12T01:00Z"
+ },
  "401909834": {
   "away_team": "Atlanta Hawks",
   "away_win_prob": 42.9,
