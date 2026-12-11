@@ -1967,5 +1967,49 @@
   "home_win_prob": 33.4,
   "predicted_winner": "Washington Capitals",
   "puck_drop": "2026-12-11T02:30Z"
+ },
+ "401892905": {
+  "away_goalie": "Joonas Korpisalo",
+  "away_team": "New York Rangers",
+  "away_win_prob": 40.7,
+  "frozen_at": "2026-12-11T11:34:05Z",
+  "home_goalie": "Daniil Tarasov",
+  "home_team": "Detroit Red Wings",
+  "home_win_prob": 59.3,
+  "predicted_winner": "Detroit Red Wings",
+  "puck_drop": "2026-12-12T00:00Z"
+ },
+ "401892906": {
+  "away_goalie": "Devin Cooley",
+  "away_team": "Calgary Flames",
+  "away_win_prob": 35.6,
+  "frozen_at": "2026-12-11T11:34:05Z",
+  "home_goalie": "Joseph Woll",
+  "home_team": "Philadelphia Flyers",
+  "home_win_prob": 64.4,
+  "predicted_winner": "Philadelphia Flyers",
+  "puck_drop": "2026-12-12T00:00Z"
+ },
+ "401892907": {
+  "away_goalie": "Semyon Varlamov",
+  "away_team": "New York Islanders",
+  "away_win_prob": 17.8,
+  "frozen_at": "2026-12-11T11:34:05Z",
+  "home_goalie": "Pyotr Kochetkov",
+  "home_team": "Carolina Hurricanes",
+  "home_win_prob": 82.2,
+  "predicted_winner": "Carolina Hurricanes",
+  "puck_drop": "2026-12-12T00:00Z"
+ },
+ "401892908": {
+  "away_goalie": "Darcy Kuemper",
+  "away_team": "Los Angeles Kings",
+  "away_win_prob": 55.1,
+  "frozen_at": "2026-12-11T11:34:05Z",
+  "home_goalie": "Yaroslav Askarov",
+  "home_team": "San Jose Sharks",
+  "home_win_prob": 44.9,
+  "predicted_winner": "Los Angeles Kings",
+  "puck_drop": "2026-12-12T03:00Z"
  }
 }
