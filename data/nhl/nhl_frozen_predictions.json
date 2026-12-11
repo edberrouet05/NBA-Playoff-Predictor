@@ -1993,11 +1993,11 @@
  "401892907": {
   "away_goalie": "Semyon Varlamov",
   "away_team": "New York Islanders",
-  "away_win_prob": 17.8,
-  "frozen_at": "2026-12-11T11:34:05Z",
-  "home_goalie": "Pyotr Kochetkov",
+  "away_win_prob": 18.4,
+  "frozen_at": "2026-12-11T16:27:02Z",
+  "home_goalie": "Brandon Bussi",
   "home_team": "Carolina Hurricanes",
-  "home_win_prob": 82.2,
+  "home_win_prob": 81.6,
   "predicted_winner": "Carolina Hurricanes",
   "puck_drop": "2026-12-12T00:00Z"
  },
