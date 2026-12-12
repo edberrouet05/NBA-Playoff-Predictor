@@ -1,4 +1,9 @@
 {
+ "anaheim ducks|buffalo sabres|2026-12-12": {
+  "away_odds": 2.12,
+  "home_odds": 1.81,
+  "saved_at": "2026-12-12T11:53:09Z"
+ },
  "anaheim ducks|montreal canadiens|2026-12-10": {
   "away_odds": 2.4,
   "home_odds": 1.64,
@@ -25,9 +30,9 @@
   "saved_at": "2026-11-08T20:21:54Z"
  },
  "atlanta falcons|cleveland browns|2026-12-13": {
-  "away_odds": 2.45,
-  "home_odds": 1.61,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "away_odds": 2.46,
+  "home_odds": 1.6,
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "atlanta falcons|tampa bay buccaneers|2026-11-01": {
   "away_odds": 2.16,
@@ -35,9 +40,9 @@
   "saved_at": "2026-11-01T15:27:38Z"
  },
  "atlanta falcons|washington commanders|2026-12-20": {
-  "away_odds": 3.0,
+  "away_odds": 2.9,
   "home_odds": 1.4,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "atlanta hawks|chicago bulls|2026-11-13": {
   "away_odds": 1.36,
@@ -48,6 +53,11 @@
   "away_odds": 2.16,
   "home_odds": 1.76,
   "saved_at": "2026-12-01T10:52:49Z"
+ },
+ "atlanta hawks|portland trail blazers|2026-12-12": {
+  "away_odds": 2.01,
+  "home_odds": 1.88,
+  "saved_at": "2026-12-12T11:53:30Z"
  },
  "baltimore ravens|atlanta falcons|2026-10-11": {
   "away_odds": 2.53,
@@ -70,9 +80,9 @@
   "saved_at": "2026-10-11T14:43:06Z"
  },
  "baltimore ravens|pittsburgh steelers|2026-12-20": {
-  "away_odds": 2.3,
-  "home_odds": 1.64,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "away_odds": 2.2,
+  "home_odds": 1.67,
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "boston bruins|tampa bay lightning|2026-12-10": {
   "away_odds": 2.32,
@@ -117,7 +127,7 @@
  "buffalo bills|green bay packers|2026-12-13": {
   "away_odds": 1.71,
   "home_odds": 2.25,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "buffalo bills|las vegas raiders|2026-10-18": {
   "away_odds": 1.43,
@@ -219,6 +229,11 @@
   "home_odds": 1.45,
   "saved_at": "2026-11-13T01:16:45Z"
  },
+ "charlotte hornets|washington wizards|2026-12-12": {
+  "away_odds": 2.04,
+  "home_odds": 1.85,
+  "saved_at": "2026-12-12T11:53:30Z"
+ },
  "chicago bears|atlanta falcons|2026-10-18": {
   "away_odds": 1.82,
   "home_odds": 2.02,
@@ -227,7 +242,7 @@
  "chicago bears|buffalo bills|2026-12-19": {
   "away_odds": 2.0,
   "home_odds": 1.8,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "chicago bears|green bay packers|2026-10-11": {
   "away_odds": 1.84,
@@ -237,7 +252,7 @@
  "chicago bears|miami dolphins|2026-12-13": {
   "away_odds": 1.06,
   "home_odds": 10.83,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "chicago bears|seattle seahawks|2026-11-02": {
   "away_odds": 2.5,
@@ -270,9 +285,9 @@
   "saved_at": "2026-11-05T02:01:37Z"
  },
  "cincinnati bengals|carolina panthers|2026-12-20": {
-  "away_odds": 1.52,
-  "home_odds": 2.55,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "away_odds": 1.5,
+  "home_odds": 2.6,
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "cincinnati bengals|cleveland browns|2026-12-06": {
   "away_odds": 1.28,
@@ -295,9 +310,9 @@
   "saved_at": "2026-11-05T02:01:37Z"
  },
  "cleveland browns|new york giants|2026-12-20": {
-  "away_odds": 2.2,
-  "home_odds": 1.68,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "away_odds": 2.24,
+  "home_odds": 1.65,
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "cleveland browns|new york jets|2026-10-11": {
   "away_odds": 2.24,
@@ -375,9 +390,9 @@
   "saved_at": "2026-11-05T02:01:37Z"
  },
  "dallas cowboys|los angeles rams|2026-12-20": {
-  "away_odds": 3.35,
-  "home_odds": 1.34,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "away_odds": 3.0,
+  "home_odds": 1.35,
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "dallas cowboys|seattle seahawks|2026-12-07": {
   "away_odds": 3.55,
@@ -410,9 +425,9 @@
   "saved_at": "2026-11-05T02:01:37Z"
  },
  "denver broncos|las vegas raiders|2026-12-20": {
-  "away_odds": 1.44,
-  "home_odds": 2.85,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "away_odds": 1.45,
+  "home_odds": 2.6,
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "denver broncos|los angeles chargers|2026-10-11": {
   "away_odds": 1.54,
@@ -420,9 +435,9 @@
   "saved_at": "2026-10-11T14:43:06Z"
  },
  "denver broncos|new york jets|2026-12-13": {
-  "away_odds": 1.65,
-  "home_odds": 2.36,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "away_odds": 1.62,
+  "home_odds": 2.41,
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "denver nuggets|golden state warriors|2026-12-10": {
   "away_odds": 1.93,
@@ -444,6 +459,11 @@
   "home_odds": 2.94,
   "saved_at": "2026-12-02T17:28:52Z"
  },
+ "denver nuggets|utah jazz|2026-12-12": {
+  "away_odds": 1.47,
+  "home_odds": 2.86,
+  "saved_at": "2026-12-12T11:53:30Z"
+ },
  "detroit lions|arizona cardinals|2026-10-11": {
   "away_odds": 1.41,
   "home_odds": 3.06,
@@ -461,8 +481,8 @@
  },
  "detroit lions|minnesota vikings|2026-12-20": {
   "away_odds": 2.05,
-  "home_odds": 1.7,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "home_odds": 1.68,
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "detroit pistons|philadelphia 76ers|2026-12-10": {
   "away_odds": 2.73,
@@ -489,10 +509,20 @@
   "home_odds": 2.85,
   "saved_at": "2026-12-06T22:47:16Z"
  },
+ "edmonton oilers|ottawa senators|2026-12-12": {
+  "away_odds": 2.25,
+  "home_odds": 1.72,
+  "saved_at": "2026-12-12T11:53:09Z"
+ },
  "edmonton oilers|toronto maple leafs|2026-11-14": {
   "away_odds": 1.68,
   "home_odds": 2.3,
   "saved_at": "2026-11-14T02:23:02Z"
+ },
+ "florida panthers|detroit red wings|2026-12-12": {
+  "away_odds": 1.53,
+  "home_odds": 2.5,
+  "saved_at": "2026-12-12T11:53:09Z"
  },
  "florida panthers|new york islanders|2026-12-01": {
   "away_odds": 1.74,
@@ -508,6 +538,11 @@
   "away_odds": 1.65,
   "home_odds": 2.38,
   "saved_at": "2026-12-03T21:34:58Z"
+ },
+ "golden state warriors|cleveland cavaliers|2026-12-12": {
+  "away_odds": 2.26,
+  "home_odds": 1.7,
+  "saved_at": "2026-12-12T11:53:30Z"
  },
  "golden state warriors|houston rockets|2026-11-11": {
   "away_odds": 3.21,
@@ -557,7 +592,7 @@
  "houston texans|washington commanders|2026-12-13": {
   "away_odds": 1.61,
   "home_odds": 2.44,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "indiana pacers|atlanta hawks|2026-12-02": {
   "away_odds": 2.76,
@@ -585,9 +620,9 @@
   "saved_at": "2026-11-01T15:27:38Z"
  },
  "indianapolis colts|philadelphia eagles|2026-12-13": {
-  "away_odds": 2.37,
+  "away_odds": 2.36,
   "home_odds": 1.65,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "indianapolis colts|pittsburgh steelers|2026-10-11": {
   "away_odds": 2.4,
@@ -596,8 +631,8 @@
  },
  "indianapolis colts|tennessee titans|2026-12-20": {
   "away_odds": 2.12,
-  "home_odds": 1.73,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "home_odds": 1.72,
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "jacksonville jaguars|baltimore ravens|2026-11-05": {
   "away_odds": 1.2,
@@ -610,9 +645,9 @@
   "saved_at": "2026-12-06T03:13:29Z"
  },
  "jacksonville jaguars|houston texans|2026-12-20": {
-  "away_odds": 1.83,
-  "home_odds": 2.0,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "away_odds": 1.8,
+  "home_odds": 1.9,
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "jacksonville jaguars|new york giants|2026-11-22": {
   "away_odds": 1.38,
@@ -631,8 +666,8 @@
  },
  "kansas city chiefs|cincinnati bengals|2026-12-13": {
   "away_odds": 1.69,
-  "home_odds": 2.27,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "home_odds": 2.28,
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "kansas city chiefs|denver broncos|2026-11-01": {
   "away_odds": 1.93,
@@ -677,7 +712,7 @@
  "los angeles chargers|las vegas raiders|2026-12-13": {
   "away_odds": 2.46,
   "home_odds": 1.6,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "los angeles chargers|los angeles rams|2026-11-01": {
   "away_odds": 3.56,
@@ -747,7 +782,7 @@
  "los angeles rams|san francisco 49ers|2026-12-13": {
   "away_odds": 3.06,
   "home_odds": 1.42,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "los angeles rams|washington commanders|2026-11-08": {
   "away_odds": 1.43,
@@ -785,9 +820,9 @@
   "saved_at": "2026-12-06T03:13:29Z"
  },
  "miami dolphins|green bay packers|2026-12-20": {
-  "away_odds": 7.5,
-  "home_odds": 1.09,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "away_odds": 8.51,
+  "home_odds": 1.07,
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "miami dolphins|indianapolis colts|2026-11-15": {
   "away_odds": 2.78,
@@ -809,6 +844,11 @@
   "home_odds": 3.95,
   "saved_at": "2026-11-11T01:34:46Z"
  },
+ "milwaukee bucks|memphis grizzlies|2026-12-12": {
+  "away_odds": 4.18,
+  "home_odds": 1.25,
+  "saved_at": "2026-12-12T11:53:30Z"
+ },
  "milwaukee bucks|orlando magic|2026-11-13": {
   "away_odds": 4.0,
   "home_odds": 1.25,
@@ -818,6 +858,11 @@
   "away_odds": 1.47,
   "home_odds": 2.85,
   "saved_at": "2026-12-02T17:28:52Z"
+ },
+ "minnesota timberwolves|phoenix suns|2026-12-12": {
+  "away_odds": 1.88,
+  "home_odds": 2.02,
+  "saved_at": "2026-12-12T11:53:30Z"
  },
  "minnesota timberwolves|portland trail blazers|2026-12-01": {
   "away_odds": 2.22,
@@ -884,6 +929,11 @@
   "home_odds": 1.83,
   "saved_at": "2026-11-11T22:41:23Z"
  },
+ "montreal canadiens|columbus blue jackets|2026-12-12": {
+  "away_odds": 1.81,
+  "home_odds": 2.12,
+  "saved_at": "2026-12-12T11:53:09Z"
+ },
  "nashville predators|anaheim ducks|2026-11-11": {
   "away_odds": 2.25,
   "home_odds": 1.72,
@@ -893,6 +943,11 @@
   "away_odds": 2.14,
   "home_odds": 1.79,
   "saved_at": "2026-11-11T01:57:14Z"
+ },
+ "nashville predators|seattle kraken|2026-12-12": {
+  "away_odds": 1.63,
+  "home_odds": 2.43,
+  "saved_at": "2026-12-12T11:53:09Z"
  },
  "nashville predators|vancouver canucks|2026-12-10": {
   "away_odds": 1.43,
@@ -910,14 +965,19 @@
   "saved_at": "2026-11-14T02:22:55Z"
  },
  "new england patriots|kansas city chiefs|2026-12-21": {
-  "away_odds": 4.2,
-  "home_odds": 1.19,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "away_odds": 4.3,
+  "home_odds": 1.18,
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "new england patriots|miami dolphins|2026-11-01": {
   "away_odds": 1.28,
   "home_odds": 4.0,
   "saved_at": "2026-11-01T15:27:38Z"
+ },
+ "new jersey devils|boston bruins|2026-12-12": {
+  "away_odds": 1.68,
+  "home_odds": 2.33,
+  "saved_at": "2026-12-12T11:53:09Z"
  },
  "new jersey devils|new york rangers|2026-12-07": {
   "away_odds": 1.69,
@@ -942,7 +1002,7 @@
  "new orleans saints|carolina panthers|2026-12-13": {
   "away_odds": 3.13,
   "home_odds": 1.4,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "new orleans saints|chicago bears|2026-11-22": {
   "away_odds": 4.5,
@@ -955,9 +1015,9 @@
   "saved_at": "2026-10-11T14:43:06Z"
  },
  "new orleans saints|tampa bay buccaneers|2026-12-20": {
-  "away_odds": 3.0,
-  "home_odds": 1.4,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "away_odds": 2.85,
+  "home_odds": 1.38,
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "new york giants|philadelphia eagles|2026-11-08": {
   "away_odds": 1.57,
@@ -965,9 +1025,9 @@
   "saved_at": "2026-11-05T02:01:37Z"
  },
  "new york giants|seattle seahawks|2026-12-13": {
-  "away_odds": 4.34,
-  "home_odds": 1.24,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "away_odds": 4.48,
+  "home_odds": 1.23,
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "new york giants|washington commanders|2026-10-11": {
   "away_odds": 2.61,
@@ -995,9 +1055,9 @@
   "saved_at": "2026-12-03T21:34:58Z"
  },
  "new york jets|arizona cardinals|2026-12-20": {
-  "away_odds": 1.63,
-  "home_odds": 2.32,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "away_odds": 1.55,
+  "home_odds": 2.35,
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "new york jets|kansas city chiefs|2026-11-08": {
   "away_odds": 4.53,
@@ -1028,6 +1088,11 @@
   "away_odds": 1.36,
   "home_odds": 3.1,
   "saved_at": "2026-11-13T01:16:45Z"
+ },
+ "new york knicks|miami heat|2026-12-12": {
+  "away_odds": 2.14,
+  "home_odds": 1.78,
+  "saved_at": "2026-12-12T11:53:30Z"
  },
  "new york knicks|milwaukee bucks|2026-12-02": {
   "away_odds": 1.39,
@@ -1083,6 +1148,11 @@
   "away_odds": 2.02,
   "home_odds": 1.89,
   "saved_at": "2026-12-02T17:28:52Z"
+ },
+ "orlando magic|philadelphia 76ers|2026-12-12": {
+  "away_odds": 2.29,
+  "home_odds": 1.68,
+  "saved_at": "2026-12-12T11:53:30Z"
  },
  "orlando magic|sacramento kings|2026-11-10": {
   "away_odds": 1.51,
@@ -1149,15 +1219,20 @@
   "home_odds": 1.76,
   "saved_at": "2026-12-02T17:28:34Z"
  },
+ "pittsburgh penguins|tampa bay lightning|2026-12-12": {
+  "away_odds": 2.38,
+  "home_odds": 1.65,
+  "saved_at": "2026-12-12T11:53:09Z"
+ },
  "pittsburgh steelers|cincinnati bengals|2026-11-15": {
   "away_odds": 2.57,
   "home_odds": 1.56,
   "saved_at": "2026-11-14T02:22:55Z"
  },
  "pittsburgh steelers|jacksonville jaguars|2026-12-14": {
-  "away_odds": 3.43,
-  "home_odds": 1.35,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "away_odds": 3.45,
+  "home_odds": 1.34,
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "pittsburgh steelers|philadelphia eagles|2026-11-22": {
   "away_odds": 1.44,
@@ -1222,7 +1297,7 @@
  "san francisco 49ers|los angeles chargers|2026-12-17": {
   "away_odds": 1.08,
   "home_odds": 7.5,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "san francisco 49ers|new york giants|2026-12-06": {
   "away_odds": 1.3,
@@ -1275,9 +1350,14 @@
   "saved_at": "2026-11-14T02:22:55Z"
  },
  "seattle seahawks|philadelphia eagles|2026-12-19": {
-  "away_odds": 1.25,
-  "home_odds": 4.0,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "away_odds": 1.22,
+  "home_odds": 4.2,
+  "saved_at": "2026-12-12T11:53:04Z"
+ },
+ "st louis blues|dallas stars|2026-12-12": {
+  "away_odds": 2.6,
+  "home_odds": 1.56,
+  "saved_at": "2026-12-12T11:53:09Z"
  },
  "st louis blues|utah mammoth|2026-11-12": {
   "away_odds": 1.78,
@@ -1290,9 +1370,9 @@
   "saved_at": "2026-12-10T10:25:12Z"
  },
  "tampa bay buccaneers|baltimore ravens|2026-12-13": {
-  "away_odds": 2.24,
-  "home_odds": 1.71,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "away_odds": 2.2,
+  "home_odds": 1.74,
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "tampa bay buccaneers|chicago bears|2026-11-08": {
   "away_odds": 3.18,
@@ -1330,9 +1410,9 @@
   "saved_at": "2026-11-14T02:22:55Z"
  },
  "tennessee titans|detroit lions|2026-12-13": {
-  "away_odds": 4.58,
-  "home_odds": 1.22,
-  "saved_at": "2026-12-11T11:36:16Z"
+  "away_odds": 4.77,
+  "home_odds": 1.21,
+  "saved_at": "2026-12-12T11:53:04Z"
  },
  "tennessee titans|indianapolis colts|2026-10-18": {
   "away_odds": 3.35,
@@ -1384,6 +1464,11 @@
   "home_odds": 1.24,
   "saved_at": "2026-12-03T21:35:16Z"
  },
+ "utah mammoth|chicago blackhawks|2026-12-12": {
+  "away_odds": 1.49,
+  "home_odds": 2.82,
+  "saved_at": "2026-12-12T11:53:09Z"
+ },
  "utah mammoth|vegas golden knights|2026-11-11": {
   "away_odds": 2.11,
   "home_odds": 1.81,
@@ -1393,6 +1478,11 @@
   "away_odds": 2.58,
   "home_odds": 1.57,
   "saved_at": "2026-12-03T21:34:58Z"
+ },
+ "vancouver canucks|los angeles kings|2026-12-12": {
+  "away_odds": 3.1,
+  "home_odds": 1.36,
+  "saved_at": "2026-12-12T11:53:09Z"
  },
  "vancouver canucks|washington capitals|2026-12-01": {
   "away_odds": 3.73,
@@ -1408,6 +1498,16 @@
   "away_odds": 2.12,
   "home_odds": 1.81,
   "saved_at": "2026-12-10T10:25:12Z"
+ },
+ "vegas golden knights|toronto maple leafs|2026-12-12": {
+  "away_odds": 1.68,
+  "home_odds": 2.33,
+  "saved_at": "2026-12-12T11:53:09Z"
+ },
+ "washington capitals|colorado avalanche|2026-12-12": {
+  "away_odds": 2.29,
+  "home_odds": 1.7,
+  "saved_at": "2026-12-12T11:53:09Z"
  },
  "washington capitals|edmonton oilers|2026-12-03": {
   "away_odds": 2.07,
@@ -1473,6 +1573,11 @@
   "away_odds": 2.42,
   "home_odds": 1.63,
   "saved_at": "2026-11-13T00:22:15Z"
+ },
+ "winnipeg jets|minnesota wild|2026-12-12": {
+  "away_odds": 2.76,
+  "home_odds": 1.51,
+  "saved_at": "2026-12-12T11:53:09Z"
  },
  "winnipeg jets|utah mammoth|2026-12-02": {
   "away_odds": 2.11,
