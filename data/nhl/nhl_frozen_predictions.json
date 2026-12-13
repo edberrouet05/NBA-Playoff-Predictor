@@ -2154,5 +2154,49 @@
   "home_win_prob": 43.8,
   "predicted_winner": "Nashville Predators",
   "puck_drop": "2026-12-13T03:00Z"
+ },
+ "401892922": {
+  "away_goalie": "Michael DiPietro",
+  "away_team": "Boston Bruins",
+  "away_win_prob": 24.1,
+  "frozen_at": "2026-12-13T14:28:51Z",
+  "home_goalie": "Pyotr Kochetkov",
+  "home_team": "Carolina Hurricanes",
+  "home_win_prob": 75.9,
+  "predicted_winner": "Carolina Hurricanes",
+  "puck_drop": "2026-12-13T18:00Z"
+ },
+ "401892923": {
+  "away_goalie": "Jet Greaves",
+  "away_team": "Columbus Blue Jackets",
+  "away_win_prob": 44.4,
+  "frozen_at": "2026-12-13T14:28:51Z",
+  "home_goalie": "Joonas Korpisalo",
+  "home_team": "New York Rangers",
+  "home_win_prob": 55.6,
+  "predicted_winner": "New York Rangers",
+  "puck_drop": "2026-12-13T23:00Z"
+ },
+ "401892924": {
+  "away_goalie": "Lukas Dostal",
+  "away_team": "Anaheim Ducks",
+  "away_win_prob": 57.4,
+  "frozen_at": "2026-12-13T14:28:51Z",
+  "home_goalie": "Sergei Bobrovsky",
+  "home_team": "Toronto Maple Leafs",
+  "home_win_prob": 42.6,
+  "predicted_winner": "Anaheim Ducks",
+  "puck_drop": "2026-12-14T00:00Z"
+ },
+ "401892925": {
+  "away_goalie": "Dennis Hildeby",
+  "away_team": "Tampa Bay Lightning",
+  "away_win_prob": 61.3,
+  "frozen_at": "2026-12-13T14:28:51Z",
+  "home_goalie": "Jordan Binnington",
+  "home_team": "St. Louis Blues",
+  "home_win_prob": 38.7,
+  "predicted_winner": "Tampa Bay Lightning",
+  "puck_drop": "2026-12-14T01:00Z"
  }
 }
