@@ -2624,10 +2624,10 @@
  },
  "401910115": {
   "away_team": "San Antonio Spurs",
-  "away_win_prob": 63.5,
-  "frozen_at": "2026-12-15T16:02:27Z",
+  "away_win_prob": 64.4,
+  "frozen_at": "2026-12-15T20:48:41Z",
   "home_team": "Cleveland Cavaliers",
-  "home_win_prob": 36.5,
+  "home_win_prob": 35.6,
   "predicted_winner": "San Antonio Spurs",
   "projected_total": 226,
   "tipoff": "2026-12-16T01:00Z"
