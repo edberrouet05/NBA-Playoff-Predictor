@@ -2279,11 +2279,11 @@
  "401892933": {
   "away_goalie": "Darcy Kuemper",
   "away_team": "Los Angeles Kings",
-  "away_win_prob": 41.9,
-  "frozen_at": "2026-12-15T12:56:42Z",
-  "home_goalie": "John Gibson",
+  "away_win_prob": 39.4,
+  "frozen_at": "2026-12-15T20:21:35Z",
+  "home_goalie": "Michal Postava",
   "home_team": "Detroit Red Wings",
-  "home_win_prob": 58.1,
+  "home_win_prob": 60.6,
   "predicted_winner": "Detroit Red Wings",
   "puck_drop": "2026-12-16T00:30Z"
  },
@@ -2312,11 +2312,11 @@
  "401892936": {
   "away_goalie": "Pyotr Kochetkov",
   "away_team": "Carolina Hurricanes",
-  "away_win_prob": 73.6,
-  "frozen_at": "2026-12-15T12:56:42Z",
-  "home_goalie": "Cam Talbot",
+  "away_win_prob": 72.2,
+  "frozen_at": "2026-12-15T20:21:35Z",
+  "home_goalie": "Jet Greaves",
   "home_team": "Columbus Blue Jackets",
-  "home_win_prob": 26.4,
+  "home_win_prob": 27.8,
   "predicted_winner": "Carolina Hurricanes",
   "puck_drop": "2026-12-16T00:00Z"
  },
