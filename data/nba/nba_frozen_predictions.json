@@ -2764,13 +2764,13 @@
  },
  "401910129": {
   "away_team": "Los Angeles Lakers",
-  "away_win_prob": 48.6,
-  "frozen_at": "2026-12-16T12:48:35Z",
+  "away_win_prob": 52.8,
+  "frozen_at": "2026-12-17T02:39:16Z",
   "home_team": "Minnesota Timberwolves",
-  "home_win_prob": 51.4,
-  "predicted_winner": "Minnesota Timberwolves",
+  "home_win_prob": 47.2,
+  "predicted_winner": "Los Angeles Lakers",
   "projected_total": 225,
-  "tipoff": "2026-12-17T02:30Z"
+  "tipoff": "2026-12-17T02:47Z"
  },
  "401937079": {
   "away_team": "Boston Celtics",
