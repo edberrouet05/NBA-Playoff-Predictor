@@ -2772,6 +2772,16 @@
   "projected_total": 225,
   "tipoff": "2026-12-17T02:47Z"
  },
+ "401910132": {
+  "away_team": "Atlanta Hawks",
+  "away_win_prob": 34.2,
+  "frozen_at": "2026-12-18T01:29:47Z",
+  "home_team": "Denver Nuggets",
+  "home_win_prob": 65.8,
+  "predicted_winner": "Denver Nuggets",
+  "projected_total": 229,
+  "tipoff": "2026-12-18T02:00Z"
+ },
  "401937079": {
   "away_team": "Boston Celtics",
   "away_win_prob": 54.9,
