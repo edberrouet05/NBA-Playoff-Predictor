@@ -2024,10 +2024,10 @@
  },
  "401873131": {
   "away_team": "Indianapolis Colts",
-  "away_win_prob": 48.9,
-  "frozen_at": "2026-12-19T01:15:49Z",
+  "away_win_prob": 49.4,
+  "frozen_at": "2026-12-19T18:40:49Z",
   "home_team": "Tennessee Titans",
-  "home_win_prob": 51.1,
+  "home_win_prob": 50.6,
   "kickoff": "2026-12-20T18:00Z",
   "predicted_winner": "Tennessee Titans",
   "projected_total": 42
@@ -2104,10 +2104,10 @@
  },
  "401873139": {
   "away_team": "New England Patriots",
-  "away_win_prob": 20.5,
-  "frozen_at": "2026-12-19T01:15:49Z",
+  "away_win_prob": 20.4,
+  "frozen_at": "2026-12-19T18:40:50Z",
   "home_team": "Kansas City Chiefs",
-  "home_win_prob": 79.5,
+  "home_win_prob": 79.6,
   "kickoff": "2026-12-22T01:15Z",
   "predicted_winner": "Kansas City Chiefs",
   "projected_total": 45
