@@ -2064,20 +2064,20 @@
  },
  "401873135": {
   "away_team": "New York Jets",
-  "away_win_prob": 48.3,
-  "frozen_at": "2026-12-19T01:15:49Z",
+  "away_win_prob": 49.1,
+  "frozen_at": "2026-12-20T19:59:56Z",
   "home_team": "Arizona Cardinals",
-  "home_win_prob": 51.7,
+  "home_win_prob": 50.9,
   "kickoff": "2026-12-20T21:05Z",
   "predicted_winner": "Arizona Cardinals",
   "projected_total": 47
  },
  "401873136": {
   "away_team": "Dallas Cowboys",
-  "away_win_prob": 38.9,
-  "frozen_at": "2026-12-19T01:15:49Z",
+  "away_win_prob": 37.8,
+  "frozen_at": "2026-12-20T19:59:56Z",
   "home_team": "Los Angeles Rams",
-  "home_win_prob": 61.1,
+  "home_win_prob": 62.2,
   "kickoff": "2026-12-20T21:25Z",
   "predicted_winner": "Los Angeles Rams",
   "projected_total": 54
