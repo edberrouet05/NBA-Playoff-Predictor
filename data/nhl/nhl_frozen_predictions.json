@@ -2737,5 +2737,49 @@
   "home_win_prob": 76.2,
   "predicted_winner": "Colorado Avalanche",
   "puck_drop": "2026-12-21T01:00Z"
+ },
+ "401892979": {
+  "away_goalie": "Jordan Binnington",
+  "away_team": "St. Louis Blues",
+  "away_win_prob": 35.7,
+  "frozen_at": "2026-12-21T22:06:00Z",
+  "home_goalie": "Jacob Markstrom",
+  "home_team": "Florida Panthers",
+  "home_win_prob": 64.3,
+  "predicted_winner": "Florida Panthers",
+  "puck_drop": "2026-12-22T00:00Z"
+ },
+ "401892980": {
+  "away_goalie": "Cam Talbot",
+  "away_team": "Columbus Blue Jackets",
+  "away_win_prob": 51.6,
+  "frozen_at": "2026-12-21T22:06:00Z",
+  "home_goalie": "Joseph Woll",
+  "home_team": "Philadelphia Flyers",
+  "home_win_prob": 48.4,
+  "predicted_winner": "Columbus Blue Jackets",
+  "puck_drop": "2026-12-22T00:00Z"
+ },
+ "401892981": {
+  "away_goalie": "Karel Vejmelka",
+  "away_team": "Utah Mammoth",
+  "away_win_prob": 66.4,
+  "frozen_at": "2026-12-21T22:06:00Z",
+  "home_goalie": "Leevi Merilainen",
+  "home_team": "Vancouver Canucks",
+  "home_win_prob": 33.6,
+  "predicted_winner": "Utah Mammoth",
+  "puck_drop": "2026-12-22T02:00Z"
+ },
+ "401892982": {
+  "away_goalie": "Brandon Bussi",
+  "away_team": "Carolina Hurricanes",
+  "away_win_prob": 60.9,
+  "frozen_at": "2026-12-21T22:06:00Z",
+  "home_goalie": "Adin Hill",
+  "home_team": "Vegas Golden Knights",
+  "home_win_prob": 39.1,
+  "predicted_winner": "Carolina Hurricanes",
+  "puck_drop": "2026-12-22T03:00Z"
  }
 }
