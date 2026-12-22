@@ -7468,3 +7468,34 @@ season,game_type,week,gameday,location,away_team,home_team,away_score,home_score
 2026,REG,13,2026-12-06,Home,Carolina Panthers,Minnesota Vikings,17,30,0.0,Bryce Young,Kirk Cousins,Dave Canales,Kevin O'Connell,U.S. Bank Stadium,401873106
 2026,REG,13,2026-12-06,Home,Houston Texans,Pittsburgh Steelers,10,13,0.0,C.J. Stroud,Mason Rudolph,DeMeco Ryans,Mike McCarthy,Acrisure Stadium,401873107
 2026,REG,13,2026-12-07,Home,Dallas Cowboys,Seattle Seahawks,10,36,0.0,Dak Prescott,Sam Darnold,Brian Schottenheimer,Mike Macdonald,Lumen Field,401873108
+2026,REG,14,2026-12-10,Home,Minnesota Vikings,New England Patriots,10,9,0.0,Kirk Cousins,Tommy DeVito,Kevin O'Connell,Mike Vrabel,Gillette Stadium,401873109
+2026,REG,14,2026-12-13,Home,Atlanta Falcons,Cleveland Browns,13,27,0.0,Andy Dalton,Shedeur Sanders,Kevin Stefanski,Todd Monken,Huntington Bank Field,401873110
+2026,REG,14,2026-12-13,Home,Chicago Bears,Miami Dolphins,29,23,0.0,Caleb Williams,Kyle McCord,Ben Johnson,Jeff Hafley,Hard Rock Stadium,401873111
+2026,REG,14,2026-12-13,Home,Denver Broncos,New York Jets,24,22,0.0,Bo Nix,Geno Smith,Sean Payton,Aaron Glenn,MetLife Stadium,401873112
+2026,REG,14,2026-12-13,Home,Houston Texans,Washington Commanders,19,22,1.0,C.J. Stroud,Jayden Daniels,DeMeco Ryans,Dan Quinn,Northwest Stadium,401873113
+2026,REG,14,2026-12-13,Home,Indianapolis Colts,Philadelphia Eagles,27,0,0.0,Anthony Richardson,Joe Milton III,Shane Steichen,Nick Sirianni,Lincoln Financial Field,401873114
+2026,REG,14,2026-12-13,Home,Kansas City Chiefs,Cincinnati Bengals,20,30,0.0,Patrick Mahomes,Joe Burrow,Andy Reid,Zac Taylor,Paycor Stadium,401873119
+2026,REG,14,2026-12-13,Home,New Orleans Saints,Carolina Panthers,35,52,0.0,Spencer Rattler,Bryce Young,Kellen Moore,Dave Canales,Bank of America Stadium,401873115
+2026,REG,14,2026-12-13,Home,Tampa Bay Buccaneers,Baltimore Ravens,33,32,0.0,Baker Mayfield,Jacoby Brissett,Todd Bowles,Jesse Minter,M&T Bank Stadium,401873116
+2026,REG,14,2026-12-13,Home,Tennessee Titans,Detroit Lions,24,31,0.0,Cam Ward,Jared Goff,Robert Saleh,Dan Campbell,Ford Field,401873117
+2026,REG,14,2026-12-13,Home,Los Angeles Chargers,Las Vegas Raiders,41,18,0.0,Justin Herbert,Fernando Mendoza,Jim Harbaugh,Klint Kubiak,Allegiant Stadium,401873118
+2026,REG,14,2026-12-13,Home,Los Angeles Rams,San Francisco 49ers,12,27,0.0,Matthew Stafford,Brock Purdy,Sean McVay,Kyle Shanahan,Levi's Stadium,401873120
+2026,REG,14,2026-12-13,Home,New York Giants,Seattle Seahawks,10,38,0.0,J.J. McCarthy,Sam Darnold,John Harbaugh,Mike Macdonald,Lumen Field,401873121
+2026,REG,14,2026-12-13,Home,Buffalo Bills,Green Bay Packers,40,37,0.0,Josh Allen,Jordan Love,Joe Brady,Matt LaFleur,Lambeau Field,401873122
+2026,REG,14,2026-12-14,Home,Pittsburgh Steelers,Jacksonville Jaguars,9,27,0.0,Mason Rudolph,Trevor Lawrence,Mike McCarthy,Liam Coen,EverBank Stadium,401873123
+2026,REG,15,2026-12-17,Home,San Francisco 49ers,Los Angeles Chargers,31,21,0.0,Brock Purdy,Justin Herbert,Kyle Shanahan,Jim Harbaugh,SoFi Stadium,401873124
+2026,REG,15,2026-12-19,Home,Seattle Seahawks,Philadelphia Eagles,25,17,0.0,Sam Darnold,Joe Milton III,Mike Macdonald,Nick Sirianni,Lincoln Financial Field,401873125
+2026,REG,15,2026-12-19,Home,Chicago Bears,Buffalo Bills,28,34,0.0,Caleb Williams,Josh Allen,Ben Johnson,Joe Brady,Highmark Stadium,401873126
+2026,REG,15,2026-12-20,Home,Atlanta Falcons,Washington Commanders,22,21,0.0,Andy Dalton,Jayden Daniels,Kevin Stefanski,Dan Quinn,Northwest Stadium,401873127
+2026,REG,15,2026-12-20,Home,Baltimore Ravens,Pittsburgh Steelers,13,13,1.0,Jacoby Brissett,Mason Rudolph,Jesse Minter,Mike McCarthy,Acrisure Stadium,401873128
+2026,REG,15,2026-12-20,Home,Cincinnati Bengals,Carolina Panthers,20,45,0.0,Joe Burrow,Bryce Young,Zac Taylor,Dave Canales,Bank of America Stadium,401873129
+2026,REG,15,2026-12-20,Home,Cleveland Browns,New York Giants,13,21,0.0,Shedeur Sanders,J.J. McCarthy,Todd Monken,John Harbaugh,MetLife Stadium,401873130
+2026,REG,15,2026-12-20,Home,Indianapolis Colts,Tennessee Titans,14,20,0.0,Anthony Richardson,Cam Ward,Shane Steichen,Robert Saleh,Nissan Stadium,401873131
+2026,REG,15,2026-12-20,Home,Jacksonville Jaguars,Houston Texans,16,10,0.0,Trevor Lawrence,C.J. Stroud,Liam Coen,DeMeco Ryans,Reliant Stadium,401873132
+2026,REG,15,2026-12-20,Home,Miami Dolphins,Green Bay Packers,7,28,0.0,Kyle McCord,Jordan Love,Jeff Hafley,Matt LaFleur,Lambeau Field,401873133
+2026,REG,15,2026-12-20,Home,New Orleans Saints,Tampa Bay Buccaneers,32,20,0.0,Spencer Rattler,Baker Mayfield,Kellen Moore,Todd Bowles,Raymond James Stadium,401873134
+2026,REG,15,2026-12-20,Home,New York Jets,Arizona Cardinals,35,14,0.0,Geno Smith,Kedon Slovis,Aaron Glenn,Mike LaFleur,State Farm Stadium,401873135
+2026,REG,15,2026-12-20,Home,Dallas Cowboys,Los Angeles Rams,23,30,0.0,Dak Prescott,Matthew Stafford,Brian Schottenheimer,Sean McVay,SoFi Stadium,401873136
+2026,REG,15,2026-12-20,Home,Denver Broncos,Las Vegas Raiders,31,30,0.0,Bo Nix,Fernando Mendoza,Sean Payton,Klint Kubiak,Allegiant Stadium,401873137
+2026,REG,15,2026-12-20,Home,Detroit Lions,Minnesota Vikings,27,24,0.0,Jared Goff,Kirk Cousins,Dan Campbell,Kevin O'Connell,U.S. Bank Stadium,401873138
+2026,REG,15,2026-12-21,Home,New England Patriots,Kansas City Chiefs,23,20,0.0,Tommy DeVito,Patrick Mahomes,Mike Vrabel,Andy Reid,GEHA Field at Arrowhead Stadium,401873139
