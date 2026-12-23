@@ -3022,6 +3022,16 @@
   "projected_total": 228,
   "tipoff": "2026-12-22T03:30Z"
  },
+ "401910171": {
+  "away_team": "Dallas Mavericks",
+  "away_win_prob": 57.1,
+  "frozen_at": "2026-12-23T02:41:39Z",
+  "home_team": "Golden State Warriors",
+  "home_win_prob": 42.9,
+  "predicted_winner": "Dallas Mavericks",
+  "projected_total": 228,
+  "tipoff": "2026-12-23T03:30Z"
+ },
  "401937079": {
   "away_team": "Boston Celtics",
   "away_win_prob": 54.9,
