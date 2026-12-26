@@ -2902,5 +2902,126 @@
   "home_win_prob": 55.2,
   "predicted_winner": "Anaheim Ducks",
   "puck_drop": "2026-12-23T02:30Z"
+ },
+ "401892994": {
+  "away_goalie": "Andrei Vasilevskiy",
+  "away_team": "Tampa Bay Lightning",
+  "away_win_prob": 52.0,
+  "frozen_at": "2026-12-26T20:16:54Z",
+  "home_goalie": "Jacob Markstrom",
+  "home_team": "Florida Panthers",
+  "home_win_prob": 48.0,
+  "predicted_winner": "Tampa Bay Lightning",
+  "puck_drop": "2026-12-26T23:00Z"
+ },
+ "401892995": {
+  "away_goalie": "Semyon Varlamov",
+  "away_team": "New York Islanders",
+  "away_win_prob": 42.5,
+  "frozen_at": "2026-12-26T20:16:54Z",
+  "home_goalie": "Michael DiPietro",
+  "home_team": "Boston Bruins",
+  "home_win_prob": 57.5,
+  "predicted_winner": "Boston Bruins",
+  "puck_drop": "2026-12-27T00:00Z"
+ },
+ "401892996": {
+  "away_goalie": "Connor Hellebuyck",
+  "away_team": "New Jersey Devils",
+  "away_win_prob": 56.6,
+  "frozen_at": "2026-12-26T20:16:54Z",
+  "home_goalie": "Colten Ellis",
+  "home_team": "Buffalo Sabres",
+  "home_win_prob": 43.4,
+  "predicted_winner": "New Jersey Devils",
+  "puck_drop": "2026-12-27T00:00Z"
+ },
+ "401892997": {
+  "away_goalie": "Anthony Stolarz",
+  "away_team": "Toronto Maple Leafs",
+  "away_win_prob": 37.6,
+  "frozen_at": "2026-12-26T20:16:54Z",
+  "home_goalie": "Jakub Dobes",
+  "home_team": "Montreal Canadiens",
+  "home_win_prob": 62.4,
+  "predicted_winner": "Montreal Canadiens",
+  "puck_drop": "2026-12-27T00:00Z"
+ },
+ "401892998": {
+  "away_goalie": "Jet Greaves",
+  "away_team": "Columbus Blue Jackets",
+  "away_win_prob": 36.4,
+  "frozen_at": "2026-12-26T20:16:54Z",
+  "home_goalie": "Logan Thompson",
+  "home_team": "Washington Capitals",
+  "home_win_prob": 63.6,
+  "predicted_winner": "Washington Capitals",
+  "puck_drop": "2026-12-27T01:00Z"
+ },
+ "401892999": {
+  "away_goalie": "Arturs Silovs",
+  "away_team": "Pittsburgh Penguins",
+  "away_win_prob": 23.0,
+  "frozen_at": "2026-12-26T20:16:54Z",
+  "home_goalie": "Pyotr Kochetkov",
+  "home_team": "Carolina Hurricanes",
+  "home_win_prob": 77.0,
+  "predicted_winner": "Carolina Hurricanes",
+  "puck_drop": "2026-12-27T00:00Z"
+ },
+ "401893000": {
+  "away_goalie": "Michal Postava",
+  "away_team": "Detroit Red Wings",
+  "away_win_prob": 53.6,
+  "frozen_at": "2026-12-26T20:16:54Z",
+  "home_goalie": "Juuse Saros",
+  "home_team": "Nashville Predators",
+  "home_win_prob": 46.4,
+  "predicted_winner": "Detroit Red Wings",
+  "puck_drop": "2026-12-27T00:00Z"
+ },
+ "401893001": {
+  "away_goalie": "Stuart Skinner",
+  "away_team": "Winnipeg Jets",
+  "away_win_prob": 27.3,
+  "frozen_at": "2026-12-26T20:16:54Z",
+  "home_goalie": "Jesper Wallstedt",
+  "home_team": "Minnesota Wild",
+  "home_win_prob": 72.7,
+  "predicted_winner": "Minnesota Wild",
+  "puck_drop": "2026-12-27T00:00Z"
+ },
+ "401893002": {
+  "away_goalie": "Leevi Merilainen",
+  "away_team": "Vancouver Canucks",
+  "away_win_prob": 37.9,
+  "frozen_at": "2026-12-26T20:16:54Z",
+  "home_goalie": "Dustin Wolf",
+  "home_team": "Calgary Flames",
+  "home_win_prob": 62.1,
+  "predicted_winner": "Calgary Flames",
+  "puck_drop": "2026-12-27T03:00Z"
+ },
+ "401893003": {
+  "away_goalie": "Karel Vejmelka",
+  "away_team": "Utah Mammoth",
+  "away_win_prob": 48.0,
+  "frozen_at": "2026-12-26T20:16:54Z",
+  "home_goalie": "Anton Forsberg",
+  "home_team": "Los Angeles Kings",
+  "home_win_prob": 52.0,
+  "predicted_winner": "Los Angeles Kings",
+  "puck_drop": "2026-12-27T03:00Z"
+ },
+ "401893004": {
+  "away_goalie": "Adin Hill",
+  "away_team": "Vegas Golden Knights",
+  "away_win_prob": 61.8,
+  "frozen_at": "2026-12-26T20:16:54Z",
+  "home_goalie": "Alex Nedeljkovic",
+  "home_team": "San Jose Sharks",
+  "home_win_prob": 38.2,
+  "predicted_winner": "Vegas Golden Knights",
+  "puck_drop": "2026-12-27T03:00Z"
  }
 }
