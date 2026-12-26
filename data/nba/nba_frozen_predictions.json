@@ -53,6 +53,16 @@
   "predicted_winner": "San Antonio Spurs",
   "tipoff": "2026-10-24T01:30Z"
  },
+ "401909101": {
+  "away_team": "Denver Nuggets",
+  "away_win_prob": 73.9,
+  "frozen_at": "2026-12-26T02:18:59Z",
+  "home_team": "Golden State Warriors",
+  "home_win_prob": 26.1,
+  "predicted_winner": "Denver Nuggets",
+  "projected_total": 230,
+  "tipoff": "2026-12-26T03:30Z"
+ },
  "401909277": {
   "away_team": "Charlotte Hornets",
   "away_win_prob": 59.4,
