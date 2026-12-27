@@ -3072,6 +3072,16 @@
   "projected_total": 226,
   "tipoff": "2026-12-24T03:30Z"
  },
+ "401910194": {
+  "away_team": "Memphis Grizzlies",
+  "away_win_prob": 70.2,
+  "frozen_at": "2026-12-27T01:46:07Z",
+  "home_team": "LA Clippers",
+  "home_win_prob": 29.8,
+  "predicted_winner": "Memphis Grizzlies",
+  "projected_total": 223,
+  "tipoff": "2026-12-27T03:30Z"
+ },
  "401937079": {
   "away_team": "Boston Celtics",
   "away_win_prob": 54.9,
