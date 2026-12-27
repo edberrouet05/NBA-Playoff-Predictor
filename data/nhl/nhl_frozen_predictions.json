@@ -3023,5 +3023,71 @@
   "home_win_prob": 38.2,
   "predicted_winner": "Vegas Golden Knights",
   "puck_drop": "2026-12-27T03:00Z"
+ },
+ "401893006": {
+  "away_goalie": "Devon Levi",
+  "away_team": "Edmonton Oilers",
+  "away_win_prob": 58.4,
+  "frozen_at": "2026-12-27T20:40:22Z",
+  "home_goalie": "Cam Talbot",
+  "home_team": "Columbus Blue Jackets",
+  "home_win_prob": 41.6,
+  "predicted_winner": "Edmonton Oilers",
+  "puck_drop": "2026-12-27T23:00Z"
+ },
+ "401893007": {
+  "away_goalie": "Joonas Korpisalo",
+  "away_team": "New York Rangers",
+  "away_win_prob": 42.1,
+  "frozen_at": "2026-12-27T20:40:22Z",
+  "home_goalie": "Joel Hofer",
+  "home_team": "St. Louis Blues",
+  "home_win_prob": 57.9,
+  "predicted_winner": "St. Louis Blues",
+  "puck_drop": "2026-12-27T22:00Z"
+ },
+ "401893008": {
+  "away_goalie": "Jake Oettinger",
+  "away_team": "Dallas Stars",
+  "away_win_prob": 62.2,
+  "frozen_at": "2026-12-27T20:40:22Z",
+  "home_goalie": "Jacob Fowler",
+  "home_team": "Montreal Canadiens",
+  "home_win_prob": 37.8,
+  "predicted_winner": "Dallas Stars",
+  "puck_drop": "2026-12-28T00:00Z"
+ },
+ "401893009": {
+  "away_goalie": "Michael DiPietro",
+  "away_team": "Boston Bruins",
+  "away_win_prob": 40.5,
+  "frozen_at": "2026-12-27T20:40:22Z",
+  "home_goalie": "Jake Allen",
+  "home_team": "New Jersey Devils",
+  "home_win_prob": 59.5,
+  "predicted_winner": "New Jersey Devils",
+  "puck_drop": "2026-12-28T00:00Z"
+ },
+ "401893010": {
+  "away_goalie": "Linus Ullmark",
+  "away_team": "Ottawa Senators",
+  "away_win_prob": 61.5,
+  "frozen_at": "2026-12-27T20:40:23Z",
+  "home_goalie": "Semyon Varlamov",
+  "home_team": "New York Islanders",
+  "home_win_prob": 38.5,
+  "predicted_winner": "Ottawa Senators",
+  "puck_drop": "2026-12-28T00:00Z"
+ },
+ "401893011": {
+  "away_goalie": "Scott Wedgewood",
+  "away_team": "Colorado Avalanche",
+  "away_win_prob": 59.7,
+  "frozen_at": "2026-12-27T20:40:23Z",
+  "home_goalie": "Ville Husso",
+  "home_team": "Anaheim Ducks",
+  "home_win_prob": 40.3,
+  "predicted_winner": "Colorado Avalanche",
+  "puck_drop": "2026-12-28T01:00Z"
  }
 }
