@@ -3184,20 +3184,20 @@
  },
  "401910205": {
   "away_team": "Philadelphia 76ers",
-  "away_win_prob": 74.9,
-  "frozen_at": "2026-12-27T20:40:41Z",
+  "away_win_prob": 83.2,
+  "frozen_at": "2026-12-28T02:07:07Z",
   "home_team": "LA Clippers",
-  "home_win_prob": 25.1,
+  "home_win_prob": 16.8,
   "predicted_winner": "Philadelphia 76ers",
   "projected_total": 222,
   "tipoff": "2026-12-28T02:00Z"
  },
  "401910206": {
   "away_team": "Memphis Grizzlies",
-  "away_win_prob": 29.0,
-  "frozen_at": "2026-12-27T20:40:41Z",
+  "away_win_prob": 34.2,
+  "frozen_at": "2026-12-28T02:07:07Z",
   "home_team": "Los Angeles Lakers",
-  "home_win_prob": 71.0,
+  "home_win_prob": 65.8,
   "predicted_winner": "Los Angeles Lakers",
   "projected_total": 225,
   "tipoff": "2026-12-28T02:00Z"
