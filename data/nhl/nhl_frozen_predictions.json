@@ -3089,5 +3089,16 @@
   "home_win_prob": 40.3,
   "predicted_winner": "Colorado Avalanche",
   "puck_drop": "2026-12-28T01:00Z"
+ },
+ "401893018": {
+  "away_goalie": "Anton Forsberg",
+  "away_team": "Los Angeles Kings",
+  "away_win_prob": 66.7,
+  "frozen_at": "2026-12-29T00:44:10Z",
+  "home_goalie": "Kevin Lankinen",
+  "home_team": "Vancouver Canucks",
+  "home_win_prob": 33.3,
+  "predicted_winner": "Los Angeles Kings",
+  "puck_drop": "2026-12-29T02:30Z"
  }
 }
