@@ -3221,5 +3221,49 @@
   "home_win_prob": 62.1,
   "predicted_winner": "Anaheim Ducks",
   "puck_drop": "2026-12-30T03:00Z"
+ },
+ "401893031": {
+  "away_goalie": "Ukko-Pekka Luukkonen",
+  "away_team": "Buffalo Sabres",
+  "away_win_prob": 43.2,
+  "frozen_at": "2026-12-30T22:19:40Z",
+  "home_goalie": "Jacob Markstrom",
+  "home_team": "Florida Panthers",
+  "home_win_prob": 56.8,
+  "predicted_winner": "Florida Panthers",
+  "puck_drop": "2026-12-31T00:00Z"
+ },
+ "401893032": {
+  "away_goalie": "Devon Levi",
+  "away_team": "Edmonton Oilers",
+  "away_win_prob": 48.7,
+  "frozen_at": "2026-12-30T22:19:40Z",
+  "home_goalie": "Michael DiPietro",
+  "home_team": "Boston Bruins",
+  "home_win_prob": 51.3,
+  "predicted_winner": "Boston Bruins",
+  "puck_drop": "2026-12-31T00:30Z"
+ },
+ "401893033": {
+  "away_goalie": "Joey Daccord",
+  "away_team": "Seattle Kraken",
+  "away_win_prob": 51.0,
+  "frozen_at": "2026-12-30T22:19:40Z",
+  "home_goalie": "Leevi Merilainen",
+  "home_team": "Vancouver Canucks",
+  "home_win_prob": 49.0,
+  "predicted_winner": "Seattle Kraken",
+  "puck_drop": "2026-12-31T02:30Z"
+ },
+ "401893034": {
+  "away_goalie": "Sergei Bobrovsky",
+  "away_team": "Toronto Maple Leafs",
+  "away_win_prob": 29.2,
+  "frozen_at": "2026-12-30T22:19:40Z",
+  "home_goalie": "Anton Forsberg",
+  "home_team": "Los Angeles Kings",
+  "home_win_prob": 70.8,
+  "predicted_winner": "Los Angeles Kings",
+  "puck_drop": "2026-12-31T03:00Z"
  }
 }
