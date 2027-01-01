@@ -2261,5 +2261,155 @@
   "kickoff": "2026-12-29T01:15Z",
   "predicted_winner": "Detroit Lions",
   "projected_total": 51
+ },
+ "401873157": {
+  "away_team": "Denver Broncos",
+  "away_win_prob": 63.9,
+  "frozen_at": "2027-01-01T03:54:05Z",
+  "home_team": "New England Patriots",
+  "home_win_prob": 36.1,
+  "kickoff": "2027-01-04T01:20Z",
+  "predicted_winner": "Denver Broncos",
+  "projected_total": 43
+ },
+ "401873158": {
+  "away_team": "Kansas City Chiefs",
+  "away_win_prob": 69.6,
+  "frozen_at": "2027-01-01T03:54:05Z",
+  "home_team": "Los Angeles Chargers",
+  "home_win_prob": 30.4,
+  "kickoff": "2027-01-03T01:00Z",
+  "predicted_winner": "Kansas City Chiefs",
+  "projected_total": 49
+ },
+ "401873159": {
+  "away_team": "Los Angeles Rams",
+  "away_win_prob": 59.1,
+  "frozen_at": "2027-01-01T03:54:05Z",
+  "home_team": "Tampa Bay Buccaneers",
+  "home_win_prob": 40.9,
+  "kickoff": "2027-01-03T18:00Z",
+  "predicted_winner": "Los Angeles Rams",
+  "projected_total": 46
+ },
+ "401873160": {
+  "away_team": "Washington Commanders",
+  "away_win_prob": 30.2,
+  "frozen_at": "2027-01-01T03:54:05Z",
+  "home_team": "Jacksonville Jaguars",
+  "home_win_prob": 69.8,
+  "kickoff": "2027-01-02T21:30Z",
+  "predicted_winner": "Jacksonville Jaguars",
+  "projected_total": 45
+ },
+ "401873161": {
+  "away_team": "Buffalo Bills",
+  "away_win_prob": 89.5,
+  "frozen_at": "2027-01-01T03:54:05Z",
+  "home_team": "Miami Dolphins",
+  "home_win_prob": 10.5,
+  "kickoff": "2027-01-03T18:00Z",
+  "predicted_winner": "Buffalo Bills",
+  "projected_total": 46
+ },
+ "401873162": {
+  "away_team": "Indianapolis Colts",
+  "away_win_prob": 43.5,
+  "frozen_at": "2027-01-01T03:54:05Z",
+  "home_team": "Cleveland Browns",
+  "home_win_prob": 56.5,
+  "kickoff": "2027-01-03T18:00Z",
+  "predicted_winner": "Cleveland Browns",
+  "projected_total": 40
+ },
+ "401873163": {
+  "away_team": "Minnesota Vikings",
+  "away_win_prob": 53.9,
+  "frozen_at": "2027-01-01T03:54:05Z",
+  "home_team": "New York Jets",
+  "home_win_prob": 46.1,
+  "kickoff": "2027-01-03T18:00Z",
+  "predicted_winner": "Minnesota Vikings",
+  "projected_total": 44
+ },
+ "401873164": {
+  "away_team": "New Orleans Saints",
+  "away_win_prob": 52.7,
+  "frozen_at": "2027-01-01T03:54:05Z",
+  "home_team": "Atlanta Falcons",
+  "home_win_prob": 47.3,
+  "kickoff": "2027-01-03T18:00Z",
+  "predicted_winner": "New Orleans Saints",
+  "projected_total": 45
+ },
+ "401873165": {
+  "away_team": "New York Giants",
+  "away_win_prob": 40.2,
+  "frozen_at": "2027-01-01T03:54:05Z",
+  "home_team": "Dallas Cowboys",
+  "home_win_prob": 59.8,
+  "kickoff": "2027-01-03T18:00Z",
+  "predicted_winner": "Dallas Cowboys",
+  "projected_total": 52
+ },
+ "401873166": {
+  "away_team": "Pittsburgh Steelers",
+  "away_win_prob": 55.1,
+  "frozen_at": "2027-01-01T03:54:05Z",
+  "home_team": "Tennessee Titans",
+  "home_win_prob": 44.9,
+  "kickoff": "2027-01-03T18:00Z",
+  "predicted_winner": "Pittsburgh Steelers",
+  "projected_total": 39
+ },
+ "401873167": {
+  "away_team": "Seattle Seahawks",
+  "away_win_prob": 57.9,
+  "frozen_at": "2027-01-01T03:54:05Z",
+  "home_team": "Carolina Panthers",
+  "home_win_prob": 42.1,
+  "kickoff": "2027-01-03T18:00Z",
+  "predicted_winner": "Seattle Seahawks",
+  "projected_total": 45
+ },
+ "401873168": {
+  "away_team": "Las Vegas Raiders",
+  "away_win_prob": 57.1,
+  "frozen_at": "2027-01-01T03:54:05Z",
+  "home_team": "Arizona Cardinals",
+  "home_win_prob": 42.9,
+  "kickoff": "2027-01-03T21:05Z",
+  "predicted_winner": "Las Vegas Raiders",
+  "projected_total": 45
+ },
+ "401873169": {
+  "away_team": "Detroit Lions",
+  "away_win_prob": 51.7,
+  "frozen_at": "2027-01-01T03:54:05Z",
+  "home_team": "Chicago Bears",
+  "home_win_prob": 48.3,
+  "kickoff": "2027-01-03T21:25Z",
+  "predicted_winner": "Detroit Lions",
+  "projected_total": 48
+ },
+ "401873170": {
+  "away_team": "Philadelphia Eagles",
+  "away_win_prob": 11.2,
+  "frozen_at": "2027-01-01T03:54:05Z",
+  "home_team": "San Francisco 49ers",
+  "home_win_prob": 88.8,
+  "kickoff": "2027-01-03T21:25Z",
+  "predicted_winner": "San Francisco 49ers",
+  "projected_total": 46
+ },
+ "401873171": {
+  "away_team": "Houston Texans",
+  "away_win_prob": 34.2,
+  "frozen_at": "2027-01-01T03:54:05Z",
+  "home_team": "Green Bay Packers",
+  "home_win_prob": 65.8,
+  "kickoff": "2027-01-05T01:15Z",
+  "predicted_winner": "Green Bay Packers",
+  "projected_total": 47
  }
 }
