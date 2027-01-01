@@ -3298,5 +3298,16 @@
   "home_win_prob": 66.4,
   "predicted_winner": "Dallas Stars",
   "puck_drop": "2027-01-01T02:00Z"
+ },
+ "401893046": {
+  "away_goalie": "Jesper Wallstedt",
+  "away_team": "Minnesota Wild",
+  "away_win_prob": 69.0,
+  "frozen_at": "2027-01-01T22:24:35Z",
+  "home_goalie": "Sergei Murashov",
+  "home_team": "Pittsburgh Penguins",
+  "home_win_prob": 31.0,
+  "predicted_winner": "Minnesota Wild",
+  "puck_drop": "2027-01-01T23:00Z"
  }
 }
